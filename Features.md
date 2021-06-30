@@ -45,3 +45,5 @@ Clicking on each of the status tiles in the navigation bar will sort your bots v
 2. Double press on the Tab key writes "commands" in the input, if it's empty.
 
 3. Clicking on the ">" symbol next to your command executes it.
+
+4. You can use your keyboards arrow keys (up/down) to navigate through your commands history.
