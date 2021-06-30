@@ -1,5 +1,9 @@
 # Development
 
+If you are more than the average user you can find some development related information here.
+
+## How to start
+
 ```
 git clone
 npm i
