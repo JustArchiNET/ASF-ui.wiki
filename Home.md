@@ -1,1 +1,3 @@
 Welcome to ASF-ui wiki! If you are looking for ASF's wiki, [click here](https://github.com/JustArchiNET/ArchiSteamFarm/wiki).
+
+All wiki pages always apply to **[latest ASF release](https://github.com/JustArchiNET/ArchiSteamFarm/releases)** only. If you'd like to see a wiki page in given fixed point of time (for example for a bit older ASF release), use **[revisions](https://github.com/JustArchiNET/ASF-ui/wiki/_history)** that are available on top of each page and pick a date that is appropriate for the date of your ASF release. We keep all pages available for current, as well as previous major ASF version.
