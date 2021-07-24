@@ -11,5 +11,5 @@
 
 ## 👷 Developers
 
-* **[🏗️ Compilation](https://github.com/JustArchiNET/ASF-ui/wiki/Compilation)**
+* **[🏗️ Development](https://github.com/JustArchiNET/ASF-ui/wiki/Development)**
 * **[🤝 Contributing guidelines](https://github.com/JustArchiNET/ASF-ui/blob/main/.github/CONTRIBUTING.md)**
