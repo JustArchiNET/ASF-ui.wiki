@@ -13,4 +13,3 @@
 
 * **[🏗️ Compilation](https://github.com/JustArchiNET/ASF-ui/wiki/Compilation)**
 * **[🤝 Contributing guidelines](https://github.com/JustArchiNET/ASF-ui/blob/main/.github/CONTRIBUTING.md)**
-* **[⚖️ License](https://github.com/JustArchiNET/ASF-ui/wiki/License)**
