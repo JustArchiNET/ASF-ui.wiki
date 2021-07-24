@@ -4,9 +4,9 @@ This FAQ covers standard questions and answers that you may have.
 
 ## General
 
-#### I can't open page `X`, it keeps reloading
+#### My problem is not listed here - What can I do?
 
-**A:** Please clear your cache.
+**A:** Please clear your cache and see if this fixes your issue.
 
 ---
 
