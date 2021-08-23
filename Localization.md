@@ -1,0 +1,1 @@
+Please read ASF's [localization wiki](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Localization).
