@@ -12,6 +12,6 @@ This FAQ covers standard questions and answers that you may have.
 
 #### My problem is not listed here - What can I do?
 
-**A:** Please clear your cache and see if that fixes your issue.
+**A:** Please clear your cache and localStorage and see if that fixes your issue.
 
 ---
