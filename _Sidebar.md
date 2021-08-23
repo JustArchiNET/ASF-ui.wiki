@@ -8,6 +8,8 @@
 
 * **[🎁 Features](https://github.com/JustArchiNET/ASF-ui/wiki/Features)**
 
+## 🧙 Advanced
+* **[🌐 Localization](https://github.com/JustArchiNET/ASF-ui/wiki/Localization)**
 
 ## 👷 Developers
 
