@@ -30,14 +30,6 @@ Clicking on each of the status tiles in the navigation bar will sort your bots v
 
 3. `CTRL + L`: clears the entire terminal output.
 
-### Commands
-
-1. `clear`: clears the entire terminal output.
-
-2. `commands`: lists all available commands.
-
-3. `help <command>`: displays a short description of the command.
-
 ### Miscellaneous
 
 1. Single press on the Tab key autocompletes currently suggested command or command argument.
