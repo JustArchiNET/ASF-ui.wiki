@@ -24,11 +24,13 @@ Clicking on each of the status tiles in the navigation bar will sort your bots v
 
 ### Shortcuts
 
-1. `CTRL + A`: moves the cursor to the start of the curent line.
+1. `CTRL + A`: moves the cursor to the start of the current line.
 
 2. `CTRL + K`: removes all characters after the cursor position to the end of the line.
 
 3. `CTRL + L`: clears the entire terminal output.
+
+4. `CTRL + U`: removes all characters from the start of the line to the cursor position.
 
 ### Miscellaneous
 
